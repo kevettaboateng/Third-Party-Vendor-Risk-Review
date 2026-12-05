@@ -1,0 +1,12 @@
+ID,Vendor,Finding,Source,Inherent Rating,Treatment,Compensating Control,Owner,Due,Status
+TPR-001,Cobaltline Verify,SOC 2 period ended 8 months ago; no current assurance,SOC 2 review,Medium,Mitigate,Bridge letter requested,Cyber GRC,Before go-live,Open
+TPR-002,Cobaltline Verify,Critical vulnerabilities fixed outside 15-day SLA (CC7.1 exception),SOC 2 exception,Medium,Mitigate,IP allowlisting and data minimisation; 90-day remediation evidence,Vendor / Cyber GRC,90 days post go-live,Open
+TPR-003,Cobaltline Verify,Quarterly access reviews completed late (CC6.2),SOC 2 exception,Low,Accept,Harbourview reviews own console users quarterly via SSO,IT / IAM,Next annual review,Accepted
+TPR-004,Cobaltline Verify,Sanctions screening module outside SOC 2 scope,SOC 2 scope review,Medium,Mitigate,Written control description; confirm in next SOC 2 scope,Vendor / Cyber GRC,90 days post go-live,Open
+TPR-005,Cobaltline Verify,Privacy TSC not in scope; data handling not independently tested,SOC 2 scope review,Medium,Transfer,DPA with retention and deletion and sub-processor terms,Legal,Before go-live,Open
+TPR-006,Cobaltline Verify,CUEC: console SSO/MFA not yet configured,CUEC mapping,High,Mitigate,N/A - Harbourview control,IT / IAM,Before go-live,Open
+TPR-007,Cobaltline Verify,CUEC: API key rotation not scheduled,CUEC mapping,Medium,Mitigate,N/A - Harbourview control,Engineering,Before go-live,Open
+TPR-008,Cobaltline Verify,CUEC: vendor audit logs not in SIEM,CUEC mapping,Medium,Mitigate,N/A - Harbourview control,Security Ops,90 days post go-live,Open
+TPR-009,Cobaltline Verify,Customer data used for model training by default,AI risk review,High,Mitigate,Contract term: no training without written consent,Legal,Before go-live,Open
+TPR-010,Cobaltline Verify,Material model changes made without advance notice,AI risk review,Medium,Mitigate,14-day change notice; monthly pass/reject rate monitoring,Vendor / Onboarding Ops,Before go-live,Open
+TPR-011,Cobaltline Verify,Concentration risk: vendor and core platform both on AWS,Fourth-party review,Medium,Accept,Vendor multi-AZ and DR test evidence; recorded in concentration register,Cyber GRC,Next annual review,Accepted
