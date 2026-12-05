@@ -43,4 +43,4 @@ Intake → Inherent risk tiering → Evidence collection (SOC 2, questionnaire, 
 ```
 
 ---
-*Author: Kevetta Boateng · [kevettaboateng.com]([https://kevettaboateng.com)](https://kevettaboateng.framer.website.) · [LinkedIn](https://www.linkedin.com/in/kevetta-boateng/)*
+*Author: Kevetta Boateng · [kevettaboateng.framer.website](https://kevettaboateng.framer.website) · [LinkedIn](https://www.linkedin.com/in/kevetta-boateng/)*
